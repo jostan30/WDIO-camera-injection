@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Test artifacts
+*.log
+logs/
+log
+
+# Media files (uploaded to BrowserStack separately)
+*.mov
+*.avi
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# WDIO reports
+allure-results/
+allure-report/
